@@ -1,0 +1,21 @@
+{
+  // Format on save for Rust files
+  "[rust]": {
+    "editor.formatOnSave": true,
+    "editor.defaultFormatter": "rust-lang.rust-analyzer",
+    
+  },
+
+  // Format on paste and type
+  "editor.formatOnPaste": true,
+  "editor.formatOnType": false,
+
+  // Rust-analyzer settings
+  "rust-analyzer.check.command": "clippy",
+  "rust-analyzer.rustfmt.extraArgs": [],
+
+  // Show inline hints (optional but helpful for learning)
+  "rust-analyzer.inlayHints.typeHints.enable": true,
+  "rust-analyzer.inlayHints.parameterHints.enable": true,
+  "terminal.integrated.defaultProfile.linux": "bash"
+}
