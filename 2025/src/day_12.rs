@@ -94,7 +94,11 @@ fn find_all_paths_from_you(input: &str) -> i64 {
 pub fn run() {
     use std::time::Instant;
 
-    let input = fs::read_to_string("inputs/day_12/input.txt").unwrap();
+    let input = fs::read_to_string(concat!(
+        env!("CARGO_MANIFEST_DIR"),
+        "/inputs/day_12/input.txt"
+    ))
+    .unwrap();
 
     let start = Instant::now();
     let result1 = find_all_paths_from_you(&input);

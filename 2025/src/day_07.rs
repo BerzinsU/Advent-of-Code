@@ -66,7 +66,11 @@ fn track_the_beam(input: &str) -> i64 {
 pub fn run() {
     use std::time::Instant;
 
-    let input = fs::read_to_string("inputs/day_7/input.txt").unwrap();
+    let input = fs::read_to_string(concat!(
+        env!("CARGO_MANIFEST_DIR"),
+        "/inputs/day_7/input.txt"
+    ))
+    .unwrap();
 
     let start = Instant::now();
     let result = split_the_beam(&input);

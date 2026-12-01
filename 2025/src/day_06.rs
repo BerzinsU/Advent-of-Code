@@ -67,7 +67,11 @@ fn do_real_cephalopod_math(input: &str) -> i64 {
 pub fn run() {
     use std::time::Instant;
 
-    let input = fs::read_to_string("inputs/day_6/input.txt").unwrap();
+    let input = fs::read_to_string(concat!(
+        env!("CARGO_MANIFEST_DIR"),
+        "/inputs/day_6/input.txt"
+    ))
+    .unwrap();
 
     let start = Instant::now();
     let result = do_cephalopod_math(&input);

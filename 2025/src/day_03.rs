@@ -47,7 +47,11 @@ fn calculate_joltage_for_banks_of_size(batteries: Lines<'_>, size: usize) -> i64
 pub fn run() {
     use std::time::Instant;
 
-    let input = fs::read_to_string("inputs/day_3/input.txt").unwrap();
+    let input = fs::read_to_string(concat!(
+        env!("CARGO_MANIFEST_DIR"),
+        "/inputs/day_3/input.txt"
+    ))
+    .unwrap();
 
     let start = Instant::now();
     let result = calculate_joltage_for_banks_of_size(input.lines(), 2);

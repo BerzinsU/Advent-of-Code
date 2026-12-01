@@ -49,7 +49,11 @@ fn part_2(input: &str) -> i32 {
 pub fn run() {
     use std::time::Instant;
 
-    let input = fs::read_to_string("inputs/day_1/input.txt").unwrap();
+    let input = fs::read_to_string(concat!(
+        env!("CARGO_MANIFEST_DIR"),
+        "/inputs/day_1/input.txt"
+    ))
+    .unwrap();
 
     let start = Instant::now();
     let result = part_1(&input);

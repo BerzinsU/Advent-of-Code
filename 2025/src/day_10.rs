@@ -183,7 +183,11 @@ fn find_the_joltage_seqs(input: &str) -> i64 {
 pub fn run() {
     use std::time::Instant;
 
-    let input = fs::read_to_string("inputs/day_10/input.txt").unwrap();
+    let input = fs::read_to_string(concat!(
+        env!("CARGO_MANIFEST_DIR"),
+        "/inputs/day_10/input.txt"
+    ))
+    .unwrap();
 
     let start = Instant::now();
     let result = find_the_init_seqs(&input);

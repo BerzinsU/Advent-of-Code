@@ -325,7 +325,11 @@ fn part_2(input: &str) {
 }
 
 fn main() {
-    let input = fs::read_to_string("inputs/day_9/input.txt").unwrap();
+    let input = fs::read_to_string(concat!(
+        env!("CARGO_MANIFEST_DIR"),
+        "/inputs/day_9/input.txt"
+    ))
+    .unwrap();
 
     part_1(&input);
     part_2(&input);

@@ -1,7 +1,7 @@
-# Rust Learning - Advent of Code 2025
+# Rust Learning - Advent of Code
 
 ## Purpose
-Learning Rust by solving Advent of Code 2025 puzzles.
+Learning Rust by solving Advent of Code puzzles. Cargo workspace with one crate per year (`2025/`, `2026/`), each with its own `src/` and `inputs/`.
 
 ## Guidelines for Claude assistance
 - **DO** help with Rust syntax, concepts, and language features

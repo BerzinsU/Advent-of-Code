@@ -130,7 +130,11 @@ fn connect_all_the_boxes(input: &str) -> i64 {
 pub fn run() {
     use std::time::Instant;
 
-    let input = fs::read_to_string("inputs/day_8/input.txt").unwrap();
+    let input = fs::read_to_string(concat!(
+        env!("CARGO_MANIFEST_DIR"),
+        "/inputs/day_8/input.txt"
+    ))
+    .unwrap();
 
     let start = Instant::now();
     let result = connect_the_boxes(&input);
