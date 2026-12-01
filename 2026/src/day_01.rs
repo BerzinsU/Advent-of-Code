@@ -5,9 +5,9 @@ enum Dir {
     Desc,
 }
 
-fn get_contraptions(_input: &str, dir: Dir) -> i64 {
+fn get_contraptions(input: &str, dir: Dir) -> i64 {
     let mut m: HashMap<i64, i64> = HashMap::new();
-    for line in _input.lines() {
+    for line in input.lines() {
         let id: i64 = line.parse().unwrap();
         *m.entry(id).or_insert(0) += 1;
     }
@@ -16,11 +16,7 @@ fn get_contraptions(_input: &str, dir: Dir) -> i64 {
         Dir::Asc => count,
         Dir::Desc => -count,
     });
-    let mut res = 1;
-    for &(id, _) in &v[..3] {
-        res *= id;
-    }
-    res
+    v[..3].iter().map(|&(id, _)| id).product()
 }
 
 pub fn run() {
