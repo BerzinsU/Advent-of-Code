@@ -1,7 +1,7 @@
 # Rust Learning - Advent of Code
 
 ## Purpose
-Learning Rust by solving Advent of Code puzzles. Cargo workspace with one crate per year (`2025/`, `2026/`), each with its own `src/` and `inputs/`.
+Learning Rust by solving Advent of Code puzzles. One folder per year. From 2025 on it's Rust: the root `Cargo.toml` is a workspace with one crate per year (`2025/`, `2026/`, ...), each with its own `src/` and `inputs/`. Earlier years (2017-2023) are Clojure, Python and C++ and not part of the workspace.
 
 ## Guidelines for Claude assistance
 - **DO** help with Rust syntax, concepts, and language features
