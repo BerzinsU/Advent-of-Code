@@ -2,6 +2,7 @@
 name = "advent_2025"
 version = "0.1.0"
 edition = "2024"
+default-run = "advent_2025"
 
 [dependencies]
 rayon = "1.10"
