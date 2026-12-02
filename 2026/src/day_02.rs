@@ -24,11 +24,11 @@ const MAP: [[i64; 6]; 6] = [
 fn part_1(program: &str) -> i64 {
     let mut res: i64 = 0;
     for line in program.lines() {
-        let mut pos = 'r';
+        let mut pos = 0;
         res = 0;
         for c in line.chars() {
-            res += MAP[idx(pos)][idx(c)];
-            pos = c;
+            res += MAP[pos][idx(c)];
+            pos = idx(c);
         }
         // println!("{res}");
     }
@@ -49,7 +49,7 @@ fn part_2(program: &str) -> i64 {
             let c_idx = idx(c);
             let dist = MAP[pos][c_idx];
             if counts[c_idx] > 0 {
-                res += dist + (6 * (counts[c_idx] - 1));
+                res += dist + (MAP[c_idx][c_idx] * (counts[c_idx] - 1));
                 pos = idx(c);
             }
         }
