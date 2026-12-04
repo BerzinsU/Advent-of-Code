@@ -1,6 +1,9 @@
 # Rust (2025+)
 /target
+
+# Puzzle inputs
 inputs/
+input*.txt
 
 pom.xml
 pom.xml.asc
